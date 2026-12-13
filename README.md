@@ -81,7 +81,7 @@ Karena website menerapkan **AJAX (`$.ajax()`)** untuk membaca file lokal `data/p
 echo "# Website-Profil-Organisasi-Kemahasiswaan" >> README.md
 git init
 git add README.md
-git commit -m "first commit"
+git commit -m "fix: buat tampilan responsif smartphone"
 git branch -M main
 git remote add origin https://github.com/priandana-hub/Website-Profil-Organisasi-Kemahasiswaan.git
 git push -u origin main
