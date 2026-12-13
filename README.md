@@ -65,12 +65,6 @@ Karena website menerapkan **AJAX (`$.ajax()`)** untuk membaca file lokal `data/p
 
 ---
 
-## Tautan Publikasi & Video Tutorial
-- **Tautan Live Website (GitHub Pages):** `[Tempel Tautan GitHub Pages Anda di Sini]`
-- **Tautan Video Tutorial (YouTube Unlisted / Google Drive):** `[Tempel Tautan Video Tutorial Anda di Sini]`
-
----
-
 ## Screenshot Tampilan Website
 > *Catatan: Tambahkan gambar screenshot tampilan desktop, tampilan mobile, fitur AJAX, dan validasi formulir ke dalam folder `screenshots/` lalu tampilkan di bawah ini sebelum dikumpulkan.*
 
