@@ -1,4 +1,4 @@
-# Website Profil Organisasi Kemahasiswaan (HIMSI UNPAM Serang)
+# Website Profil Organisasi Kemahasiswaan (HMSI UNPAM Serang)
 
 Project Ujian Akhir Semester (UAS) Mata Kuliah **Pemrograman Web 1**  
 Program Studi Sistem Informasi S-1 — Universitas Pamulang Kampus Serang  
@@ -71,7 +71,8 @@ Karena website menerapkan **AJAX (`$.ajax()`)** untuk membaca file lokal `data/p
 1. **Tampilan Halaman Utama (Desktop):** `![Beranda Desktop](c:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 154551.png)`
 2. **Tampilan Program Kerja (AJAX JSON):** `![Program Kerja AJAX](c:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 154522.png)`
 3. **Tampilan Formulir Aspirasi & Daftar Data:** `![Formulir & Daftar](c:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2026-12-13 194353.png)`
-4. **Tampilan Responsif (Smartphone):** `![Tampilan Mobile](screenshots/tampilan-mobile.png)`
+4. **Tampilan Responsif (Smartphone):** `![Tampilan Mobile](<img width="739" height="1600" alt="Screenshoot responsif smartphone" src="https://github.com/user-attachments/assets/17e43ad6-5ce3-484e-b663-9e70bdc62ffb" />
+)`
 echo "# Website-Profil-Organisasi-Kemahasiswaan" >> README.md
 git init
 git add README.md
