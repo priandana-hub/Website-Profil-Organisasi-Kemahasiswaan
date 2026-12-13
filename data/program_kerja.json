@@ -1,0 +1,42 @@
+[
+  {
+    "id": "PK-01",
+    "nama": "HIMSI Tech Fest & Seminar Nasional",
+    "divisi": "Pendidikan & Riset",
+    "periode": "Oktober 2026",
+    "status": "Terlaksana",
+    "deskripsi": "Seminar nasional teknologi informasi dan kompetisi UI/UX tingkat mahasiswa se-Banten."
+  },
+  {
+    "id": "PK-02",
+    "nama": "Pelatihan Web Development Dasar (HTML, CSS, JS)",
+    "divisi": "Pengembangan Sumber Daya Mahasiswa",
+    "periode": "November 2026",
+    "status": "Berjalan",
+    "deskripsi": "Workshop intensif pembuatan website responsif untuk mahasiswa baru Program Studi Sistem Informasi."
+  },
+  {
+    "id": "PK-03",
+    "nama": "HIMSI Peduli & Bakti Sosial Desa",
+    "divisi": "Sosial & Pengabdian Masyarakat",
+    "periode": "Desember 2026",
+    "status": "Akan Datang",
+    "deskripsi": "Literasi digital bagi pelaku UMKM desa serta penyaluran donasi buku dan alat tulis."
+  },
+  {
+    "id": "PK-04",
+    "nama": "Company Visit & Kuliah Umum Industri IT",
+    "divisi": "Hubungan Masyarakat & Kemitraan",
+    "periode": "Januari 2027",
+    "status": "Akan Datang",
+    "deskripsi": "Kunjungan industri ke perusahaan teknologi untuk mengenalkan budaya kerja dan peluang magang."
+  },
+  {
+    "id": "PK-05",
+    "nama": "Turnamen E-Sport & Pekan Olahraga Mahasiswa SI",
+    "divisi": "Minat & Bakat",
+    "periode": "Februari 2027",
+    "status": "Akan Datang",
+    "deskripsi": "Ajang mempererat solidaritas antarangkatan melalui kompetisi futsal, bulu tangkis, dan e-sport."
+  }
+]

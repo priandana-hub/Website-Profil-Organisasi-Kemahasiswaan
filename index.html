@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIMSI UNPAM Serang - Website Profil Organisasi Kemahasiswaan</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Library jQuery via CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HEADER & NAVIGASI -->
+  <header class="site-header" id="beranda">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#beranda" class="brand">
+        <span class="brand-badge">HIMSI</span>
+        <div class="brand-text">
+          <strong>HIMSI UNPAM SERANG</strong>
+          <small>Himpunan Mahasiswa Sistem Informasi</small>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+        <li><a href="#profil" class="nav-link">Profil &amp; Visi Misi</a></li>
+        <li><a href="#pengurus" class="nav-link">Kepengurusan</a></li>
+        <li><a href="#proker" class="nav-link">Program Kerja</a></li>
+        <li><a href="#aspirasi" class="nav-link">Aspirasi &amp; Kegiatan</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-content">
+        <span class="hero-tag">Organisasi Kemahasiswaan &bull; Periode 2026/2027</span>
+        <h1>Wadah Aspirasi, Inovasi, dan Kolaborasi Mahasiswa Sistem Informasi</h1>
+        <p>
+          Website resmi Himpunan Mahasiswa Sistem Informasi (HIMSI) Universitas Pamulang Kampus Serang.
+          Temukan informasi profil organisasi, struktur kepengurusan, agenda program kerja, hingga layanan
+          penyampaian aspirasi serta usulan kegiatan mahasiswa.
+        </p>
+        <div class="hero-actions">
+          <a href="#proker" class="btn btn-primary">Lihat Program Kerja</a>
+          <a href="#aspirasi" class="btn btn-outline">Kirim Aspirasi / Usulan</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Ringkasan Statistik Organisasi">
+        <h2>Sekilas HIMSI 2026/2027</h2>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" id="statPengurus">5</span>
+            <span class="stat-label">Divisi Aktif</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="statProker">5</span>
+            <span class="stat-label">Program Kerja</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="statAspirasi">0</span>
+            <span class="stat-label">Aspirasi Masuk</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">2021</span>
+            <span class="stat-label">Tahun Berdiri</span>
+          </div>
+        </div>
+        <p class="hero-note">
+          Sekretariat: Gedung Kampus Serang, Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang.
+        </p>
+      </aside>
+    </section>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- SECTION PROFIL & VISI MISI -->
+    <section id="profil" class="section container">
+      <div class="section-header">
+        <span class="section-subtitle">Tentang Kami</span>
+        <h2>Profil Organisasi, Visi, dan Misi</h2>
+        <p>Mengenal lebih dekat identitas dan arah gerak Himpunan Mahasiswa Sistem Informasi.</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>Profil Singkat HIMSI</h3>
+          <p>
+            <strong>Himpunan Mahasiswa Sistem Informasi (HIMSI)</strong> merupakan organisasi kemahasiswaan
+            tingkat program studi yang berperan sebagai pusat pengembangan intelektual, kepemimpinan,
+            kreativitas teknologi, dan pengabdian masyarakat bagi seluruh mahasiswa Sistem Informasi S-1.
+          </p>
+          <p>
+            Melalui berbagai kegiatan pelatihan teknis, seminar nasional, dan forum diskusi akademik,
+            HIMSI berkomitmen menjembatani komunikasi antara mahasiswa, program studi, dan dunia industri.
+          </p>
+          <button type="button" class="btn btn-secondary btn-sm" id="btnToggleSejarah">
+            Tampilkan / Sembunyikan Sejarah Singkat
+          </button>
+          <div id="boxSejarah" class="info-box hidden">
+            <p>
+              HIMSI Kampus Serang dibentuk sebagai wadah koordinasi mahasiswa Sistem Informasi untuk
+              mendorong budaya riset, pengembangan perangkat lunak, dan solidaritas antarangkatan secara berkelanjutan.
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Visi &amp; Misi Organisasi</h3>
+          <div class="visi-box">
+            <h4>Visi</h4>
+            <p>
+              “Mewujudkan HIMSI sebagai organisasi kemahasiswaan yang adaptif, inovatif di bidang teknologi
+              informasi, berintegritas, serta berdampak nyata bagi mahasiswa dan masyarakat.”
+            </p>
+          </div>
+          <h4>Misi</h4>
+          <ul class="mission-list">
+            <li>Menyelenggarakan pelatihan dan seminar untuk meningkatkan kompetensi teknologi mahasiswa.</li>
+            <li>Menampung dan menyalurkan aspirasi mahasiswa Sistem Informasi secara konstruktif.</li>
+            <li>Membangun jejaring kolaborasi dengan komunitas IT, alumni, dan instansi eksternal.</li>
+            <li>Mengembangkan kegiatan sosial dan pengabdian masyarakat berbasis literasi digital.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION STRUKTUR KEPENGURUSAN -->
+    <section id="pengurus" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Kabinet Sinergi Teknologi</span>
+          <h2>Struktur Kepengurusan Inti</h2>
+          <p>Arahkan kursor ke kartu pengurus atau gunakan filter divisi untuk melihat detail peran.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter Divisi Pengurus">
+          <button type="button" class="filter-btn active" data-filter="all">Semua Pengurus</button>
+          <button type="button" class="filter-btn" data-filter="bph">Badan Pengurus Harian</button>
+          <button type="button" class="filter-btn" data-filter="divisi">Koordinator Divisi</button>
+        </div>
+
+        <div class="cards-grid" id="pengurusGrid">
+          <article class="member-card" data-category="bph">
+            <div class="avatar">RP</div>
+            <h3>Rizky Pratama</h3>
+            <span class="role-badge">Ketua Umum</span>
+            <p>Memimpin arah kebijakan organisasi dan koordinasi eksternal tingkat universitas.</p>
+          </article>
+
+          <article class="member-card" data-category="bph">
+            <div class="avatar">AN</div>
+            <h3>Aulia Nisa</h3>
+            <span class="role-badge">Wakil Ketua Umum</span>
+            <p>Mengawasi kinerja internal divisi serta memastikan kelancaran evaluasi program kerja.</p>
+          </article>
+
+          <article class="member-card" data-category="bph">
+            <div class="avatar">DF</div>
+            <h3>Dina Fitriani</h3>
+            <span class="role-badge">Sekretaris Umum</span>
+            <p>Mengelola administrasi kesekretariatan, persuratan, notulensi, dan arsip organisasi.</p>
+          </article>
+
+          <article class="member-card" data-category="bph">
+            <div class="avatar">FH</div>
+            <h3>Fajar Hidayat</h3>
+            <span class="role-badge">Bendahara Umum</span>
+            <p>Mengatur perencanaan anggaran, pembukuan kas, dan laporan keuangan kegiatan.</p>
+          </article>
+
+          <article class="member-card" data-category="divisi">
+            <div class="avatar">NS</div>
+            <h3>Nabila Salsabila</h3>
+            <span class="role-badge">Kadiv Pendidikan &amp; Riset</span>
+            <p>Merancang seminar, kelompok studi pemrograman, dan pendampingan lomba karya ilmiah.</p>
+          </article>
+
+          <article class="member-card" data-category="divisi">
+            <div class="avatar">BA</div>
+            <h3>Bagas Saputra</h3>
+            <span class="role-badge">Kadiv Humas &amp; Media</span>
+            <p>Mengelola publikasi media sosial, dokumentasi kegiatan, dan kemitraan eksternal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PROGRAM KERJA (AJAX JSON) -->
+    <section id="proker" class="section container">
+      <div class="section-header">
+        <span class="section-subtitle">Agenda &amp; Kegiatan</span>
+        <h2>Program Kerja Organisasi (AJAX JSON)</h2>
+        <p>Data program kerja dimuat secara dinamis dari file JSON menggunakan jQuery AJAX tanpa reload halaman.</p>
+      </div>
+
+      <div class="ajax-controls">
+        <button type="button" class="btn btn-primary" id="btnLoadProker">Muat Ulang Data Program Kerja (AJAX)</button>
+        <input type="text" id="searchProker" class="search-input" placeholder="Cari nama program kerja atau divisi..." aria-label="Cari Program Kerja" />
+      </div>
+
+      <!-- Notifikasi Status AJAX -->
+      <div id="ajaxStatus" class="alert hidden" role="status"></div>
+
+      <div class="table-responsive">
+        <table class="data-table" id="tabelProker">
+          <thead>
+            <tr>
+              <th>Kode</th>
+              <th>Nama Program Kerja</th>
+              <th>Divisi Penanggung Jawab</th>
+              <th>Periode</th>
+              <th>Status</th>
+              <th>Deskripsi Kegiatan</th>
+            </tr>
+          </thead>
+          <tbody id="prokerBody">
+            <!-- Diisi otomatis via AJAX -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION FORMULIR ASPIRASI & KEGIATAN + KELOLA DATA -->
+    <section id="aspirasi" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Partisipasi Mahasiswa</span>
+          <h2>Formulir Aspirasi &amp; Usulan Kegiatan Mahasiswa</h2>
+          <p>Sampaikan aspirasi, kritik membangun, atau usulan kegiatan kemahasiswaan untuk HIMSI.</p>
+        </div>
+
+        <div class="grid-form-layout">
+          <!-- FORMULIR INPUT -->
+          <article class="card">
+            <h3>Input Aspirasi / Usulan Baru</h3>
+            <p class="form-hint">Tanda <span class="required">*</span> wajib diisi dengan format yang benar.</p>
+
+            <div id="formAlert" class="alert hidden" role="alert"></div>
+
+            <form id="formAspirasi" novalidate>
+              <div class="form-group">
+                <label for="namaMahasiswa">Nama Lengkap Mahasiswa <span class="required">*</span></label>
+                <input type="text" id="namaMahasiswa" name="namaMahasiswa" placeholder="Contoh: Ahmad Priandana" required />
+                <small class="error-text" id="errNama"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="emailMahasiswa">Email Aktif <span class="required">*</span></label>
+                <input type="email" id="emailMahasiswa" name="emailMahasiswa" placeholder="Contoh: mahasiswa@unpam.ac.id" required />
+                <small class="error-text" id="errEmail"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="teleponMahasiswa">Nomor WhatsApp / Telepon <span class="required">*</span></label>
+                <input type="tel" id="teleponMahasiswa" name="teleponMahasiswa" placeholder="Contoh: 081234567890" required />
+                <small class="error-text" id="errTelepon"></small>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="kategoriAspirasi">Kategori Layanan / Kegiatan <span class="required">*</span></label>
+                  <select id="kategoriAspirasi" name="kategoriAspirasi" required>
+                    <option value="">-- Pilih Kategori --</option>
+                    <option value="Usulan Workshop / Pelatihan">Usulan Workshop / Pelatihan</option>
+                    <option value="Aspirasi Akademik & Kampus">Aspirasi Akademik &amp; Kampus</option>
+                    <option value="Kolaborasi Event Mahasiswa">Kolaborasi Event Mahasiswa</option>
+                    <option value="Kritik & Saran Organisasi">Kritik &amp; Saran Organisasi</option>
+                  </select>
+                  <small class="error-text" id="errKategori"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="tanggalKegiatan">Target Tanggal / Jadwal <span class="required">*</span></label>
+                  <input type="date" id="tanggalKegiatan" name="tanggalKegiatan" required />
+                  <small class="error-text" id="errTanggal"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="pesanAspirasi">Detail Aspirasi / Usulan Kegiatan <span class="required">*</span></label>
+                <textarea id="pesanAspirasi" name="pesanAspirasi" rows="4" placeholder="Tuliskan rincian usulan kegiatan atau aspirasi Anda minimal 15 karakter..." required></textarea>
+                <div class="char-counter"><span id="charCount">0</span> karakter</div>
+                <small class="error-text" id="errPesan"></small>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Kirim Aspirasi</button>
+                <button type="reset" class="btn btn-secondary" id="btnResetForm">Reset Form</button>
+              </div>
+            </form>
+          </article>
+
+          <!-- DAFTAR DATA ASPIRASI -->
+          <article class="card">
+            <div class="list-header">
+              <div>
+                <h3>Daftar Aspirasi &amp; Usulan Masuk</h3>
+                <p class="form-hint">Data tersimpan di Array &amp; localStorage browser. Anda dapat menghapus data kapan saja.</p>
+              </div>
+              <button type="button" class="btn btn-danger btn-sm" id="btnHapusSemua">Hapus Semua</button>
+            </div>
+
+            <div id="emptyState" class="empty-state">
+              Belum ada data aspirasi yang masuk. Silakan isi formulir di samping untuk menambahkan data.
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table" id="tabelAspirasi">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Pengirim &amp; Kontak</th>
+                    <th>Kategori &amp; Jadwal</th>
+                    <th>Detail Aspirasi</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="aspirasiBody">
+                  <!-- Diisi dinamis melalui JavaScript DOM & Array -->
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>HIMSI UNPAM Kampus Serang</h3>
+        <p>Himpunan Mahasiswa Program Studi Sistem Informasi S-1.</p>
+        <p>Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Kota Serang, Banten.</p>
+      </div>
+      <div>
+        <h4>Kontak Resmi</h4>
+        <p>Email: himsi.serang@unpam.ac.id</p>
+        <p>Instagram: @himsi_unpamserang</p>
+        <p>WhatsApp Sekretariat: 0821-2422-5399</p>
+      </div>
+      <div>
+        <h4>Informasi Project UAS</h4>
+        <p>Mata Kuliah: Pemrograman Web 1</p>
+        <p>Tema Absen No. 3: Website Profil Organisasi Kemahasiswaan</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 HIMSI Universitas Pamulang Kampus Serang. Dikembangkan untuk UAS Pemrograman Web 1.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
